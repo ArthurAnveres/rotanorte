@@ -1,0 +1,41 @@
+.brands {
+  overflow: hidden;
+  border-block: 1px solid var(--line);
+  background: linear-gradient(180deg, rgba(18, 24, 32, 0.55), rgba(6, 8, 11, 0.2));
+  padding: 1.35rem 0;
+}
+
+.brands-track {
+  display: flex;
+  gap: 3rem;
+  width: max-content;
+  animation: brandMarquee 28s linear infinite;
+}
+
+.brands-track span {
+  font-family: var(--font-display);
+  font-size: clamp(0.95rem, 2vw, 1.15rem);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--steel);
+  white-space: nowrap;
+}
+
+.brands-track span:nth-child(odd) {
+  color: var(--fog);
+}
+
+@keyframes brandMarquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .brands-track {
+    animation: none;
+  }
+}

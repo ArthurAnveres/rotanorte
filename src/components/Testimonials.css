@@ -1,0 +1,54 @@
+.testimonials {
+  border-top: 1px solid var(--line);
+  background:
+    radial-gradient(ellipse at bottom right, rgba(212, 175, 87, 0.08), transparent 42%),
+    var(--ink);
+}
+
+.testimonials-head {
+  margin-bottom: clamp(2rem, 5vw, 3rem);
+}
+
+.testimonial {
+  max-width: 56rem;
+  padding: clamp(1.5rem, 4vw, 2.5rem) 0 0;
+  border-top: 1px solid var(--line);
+}
+
+.testimonial blockquote {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.45rem, 3.4vw, 2.35rem);
+  font-weight: 500;
+  line-height: 1.35;
+  letter-spacing: -0.035em;
+  color: var(--mist);
+  text-wrap: pretty;
+}
+
+.testimonial figcaption {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 2.2rem;
+}
+
+.testimonial img {
+  width: 3.5rem;
+  height: 3.5rem;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 1px solid rgba(212, 175, 87, 0.4);
+}
+
+.testimonial strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1rem;
+  letter-spacing: -0.02em;
+}
+
+.testimonial span {
+  color: var(--fog);
+  font-size: 0.88rem;
+}

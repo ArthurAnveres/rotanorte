@@ -1,0 +1,33 @@
+.promise {
+  position: relative;
+  padding: clamp(4.5rem, 9vw, 7rem) 0;
+  border-block: 1px solid var(--line);
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 20% 40%, rgba(31, 92, 77, 0.28), transparent 45%),
+    radial-gradient(ellipse at 85% 60%, rgba(212, 175, 87, 0.16), transparent 40%),
+    #090c11;
+}
+
+.promise-inner {
+  display: grid;
+  gap: 1.4rem;
+  max-width: 52rem;
+}
+
+.promise h2 {
+  font-size: clamp(2.2rem, 5vw, 3.8rem);
+  max-width: 14ch;
+}
+
+.promise-inner > p {
+  max-width: 42ch;
+  color: var(--fog);
+  font-size: 1.08rem;
+  line-height: 1.7;
+}
+
+.promise .btn {
+  width: fit-content;
+  margin-top: 0.5rem;
+}

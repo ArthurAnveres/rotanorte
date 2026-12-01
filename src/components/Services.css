@@ -1,0 +1,63 @@
+.services {
+  background:
+    linear-gradient(180deg, #080b10, #06080b 40%, #070a0e),
+    var(--ink);
+  border-top: 1px solid var(--line);
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: clamp(2rem, 6vw, 5.5rem);
+  align-items: start;
+}
+
+.services-intro .btn {
+  margin-top: 2rem;
+}
+
+.services-list {
+  display: grid;
+}
+
+.service-item {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1.4rem;
+  padding: 1.55rem 0;
+  border-top: 1px solid var(--line);
+  transition: background 0.35s ease, padding-left 0.35s var(--ease-out);
+}
+
+.service-item:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+.service-item:hover {
+  padding-left: 0.6rem;
+  background: linear-gradient(90deg, rgba(212, 175, 87, 0.05), transparent);
+}
+
+.service-item span {
+  font-family: var(--font-display);
+  font-size: 0.9rem;
+  color: var(--brass);
+  padding-top: 0.25rem;
+}
+
+.service-item h3 {
+  font-size: clamp(1.25rem, 2vw, 1.55rem);
+  margin-bottom: 0.45rem;
+}
+
+.service-item p {
+  color: var(--fog);
+  max-width: 44ch;
+  line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+}

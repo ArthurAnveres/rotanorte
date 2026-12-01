@@ -1,0 +1,304 @@
+.hero {
+  position: relative;
+  min-height: 100svh;
+  display: grid;
+  align-items: end;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.hero-visual {
+  position: absolute;
+  inset: -8% 0 0;
+  z-index: -1;
+  background: #06080b;
+  will-change: transform;
+}
+
+.hero-sky {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 55% 40% at 50% 12%, rgba(60, 175, 145, 0.18), transparent 60%),
+    radial-gradient(ellipse 40% 30% at 82% 22%, rgba(212, 175, 87, 0.18), transparent 55%),
+    radial-gradient(ellipse 30% 24% at 18% 30%, rgba(90, 120, 170, 0.12), transparent 60%),
+    linear-gradient(180deg, #0a121a 0%, #06080b 52%, #040506 100%);
+}
+
+.hero-stars {
+  position: absolute;
+  inset: 0 0 40%;
+  pointer-events: none;
+}
+
+.hero-star {
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  border-radius: 50%;
+  background: #fff;
+  opacity: 0.55;
+  box-shadow: 0 0 6px rgba(255, 255, 255, 0.45);
+}
+
+.hero-glow {
+  position: absolute;
+  left: 50%;
+  top: 24%;
+  width: min(72vw, 560px);
+  height: min(42vw, 300px);
+  transform: translateX(-50%);
+  background: radial-gradient(circle, rgba(212, 175, 87, 0.32), transparent 70%);
+  filter: blur(22px);
+  opacity: 0.55;
+}
+
+.hero-beam {
+  position: absolute;
+  top: 34%;
+  width: 38%;
+  height: 2px;
+  opacity: 0.35;
+  transform-origin: center;
+  background: linear-gradient(90deg, transparent, rgba(255, 230, 180, 0.75), transparent);
+  filter: blur(1px);
+}
+
+.hero-beam-left {
+  left: 8%;
+  transform: rotate(-18deg);
+}
+
+.hero-beam-right {
+  right: 8%;
+  transform: rotate(18deg);
+}
+
+.hero-horizon {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 36%;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(238, 242, 247, 0.12),
+    rgba(212, 175, 87, 0.45),
+    rgba(238, 242, 247, 0.12),
+    transparent
+  );
+}
+
+.hero-canopy {
+  position: absolute;
+  bottom: 34%;
+  width: 42%;
+  height: 32%;
+  opacity: 0.7;
+  background:
+    linear-gradient(180deg, transparent 10%, rgba(8, 24, 20, 0.95)),
+    repeating-linear-gradient(
+      95deg,
+      transparent 0 18px,
+      rgba(18, 48, 40, 0.35) 18px 22px
+    );
+  mask-image: linear-gradient(90deg, #000, transparent 92%);
+}
+
+.hero-canopy-left {
+  left: -6%;
+  transform: skewX(6deg);
+}
+
+.hero-canopy-right {
+  right: -6%;
+  transform: skewX(-6deg) scaleX(-1);
+  mask-image: linear-gradient(90deg, #000, transparent 92%);
+}
+
+.hero-road {
+  position: absolute;
+  left: 50%;
+  bottom: -4%;
+  width: 170%;
+  height: 44%;
+  transform: translateX(-50%) perspective(720px) rotateX(60deg);
+  transform-origin: center top;
+  background:
+    linear-gradient(180deg, rgba(20, 26, 34, 0.15), rgba(8, 10, 14, 0.98)),
+    repeating-linear-gradient(90deg, #151c26 0 46%, #0d1218 46% 54%, #151c26 54% 100%);
+  border-top: 1px solid rgba(212, 175, 87, 0.18);
+  box-shadow: inset 0 40px 80px rgba(0, 0, 0, 0.45);
+}
+
+.hero-road-edge {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: linear-gradient(180deg, rgba(238, 242, 247, 0.55), rgba(238, 242, 247, 0.05));
+}
+
+.hero-road-edge-l {
+  left: 28%;
+}
+
+.hero-road-edge-r {
+  right: 28%;
+}
+
+.hero-road-line {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 12px;
+  transform: translateX(-50%);
+  background: repeating-linear-gradient(
+    180deg,
+    rgba(212, 175, 87, 0.95) 0 34px,
+    transparent 34px 70px
+  );
+  background-size: 100% 200%;
+  filter: drop-shadow(0 0 8px rgba(212, 175, 87, 0.35));
+}
+
+.hero-fog {
+  position: absolute;
+  inset: auto 0 0;
+  height: 28%;
+  background: linear-gradient(180deg, transparent, rgba(6, 8, 11, 0.85));
+}
+
+.hero-content {
+  position: relative;
+  padding: calc(var(--nav-h) + 4rem) 0 8rem;
+  display: grid;
+  gap: 1.35rem;
+  max-width: 980px;
+}
+
+.hero-kicker {
+  color: var(--brass-soft);
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.hero-brand {
+  display: grid;
+  gap: 0.05em;
+  margin: 0;
+}
+
+.hero-brand-line {
+  display: block;
+  overflow: hidden;
+}
+
+.hero-brand-line span {
+  display: block;
+  font-family: var(--font-display);
+  font-size: clamp(3.6rem, 13vw, 9rem);
+  font-weight: 800;
+  letter-spacing: -0.07em;
+  line-height: 0.9;
+  background: linear-gradient(180deg, #ffffff 8%, #d5dde8 62%, #8f9aab 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.hero-copy p {
+  max-width: 38ch;
+  color: var(--fog);
+  font-size: clamp(1rem, 2vw, 1.15rem);
+  line-height: 1.65;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  margin-top: 0.35rem;
+}
+
+.hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem 2.2rem;
+  margin-top: 1rem;
+  padding-top: 1.3rem;
+  border-top: 1px solid var(--line);
+  max-width: 34rem;
+}
+
+.hero-meta div {
+  display: grid;
+  gap: 0.15rem;
+}
+
+.hero-meta strong {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  letter-spacing: -0.03em;
+}
+
+.hero-meta span {
+  color: var(--steel);
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+}
+
+.hero-scroll {
+  position: absolute;
+  left: 50%;
+  bottom: 1.5rem;
+  transform: translateX(-50%);
+  display: grid;
+  justify-items: center;
+  gap: 0.55rem;
+  color: var(--steel);
+  font-size: 0.7rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.hero-scroll i {
+  width: 1px;
+  height: 2.6rem;
+  background: linear-gradient(180deg, var(--brass), transparent);
+  animation: scrollPulse 1.8s var(--ease-out) infinite;
+}
+
+@keyframes scrollPulse {
+  0% {
+    transform: scaleY(0.35);
+    opacity: 0.25;
+    transform-origin: top;
+  }
+  50% {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scaleY(0.35);
+    opacity: 0.25;
+  }
+}
+
+@media (max-width: 720px) {
+  .hero-content {
+    padding: calc(var(--nav-h) + 3rem) 0 6.5rem;
+  }
+
+  .hero-meta {
+    gap: 1.1rem 1.5rem;
+  }
+
+  .hero-brand-line span {
+    font-size: clamp(3.2rem, 19vw, 5rem);
+  }
+}

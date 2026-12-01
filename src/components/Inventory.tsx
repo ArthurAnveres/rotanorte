@@ -145,9 +145,9 @@ export function Inventory() {
             <h2 className="section-title">Pronto para a próxima rota</h2>
           </div>
           <p className="section-lead">
-            Todos os veículos com fotos reais do nosso pátio em Monte das Oliveiras. Passe o mouse
-            nas fotos para ver outros ângulos, abra a ficha completa ou compare até três lado a
-            lado.
+            Todos os veículos com fotos reais do nosso pátio em Monte das Oliveiras. Deslize ou passe
+            o mouse nas fotos para ver outros ângulos, abra a ficha completa ou compare até três
+            lado a lado.
           </p>
         </div>
 

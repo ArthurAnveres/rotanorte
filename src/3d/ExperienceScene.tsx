@@ -55,6 +55,15 @@ function CameraRig({ progress }: { progress: React.MutableRefObject<number> }) {
       targetLook.current.set(0.1, 0.55, 0.15)
     }
 
+    // Tela em pé: afasta a câmera e abre a lente para o carro caber na largura
+    const aspect = state.size.width / Math.max(state.size.height, 1)
+    const narrow = THREE.MathUtils.clamp((1.35 - aspect) / 0.85, 0, 1)
+    if (narrow > 0) {
+      targetPos.current.sub(targetLook.current).multiplyScalar(1 + narrow * 0.42).add(targetLook.current)
+      targetPos.current.y += narrow * 0.6
+      fov += narrow * 12
+    }
+
     // Trava: distância mínima do carro
     const dist = Math.hypot(targetPos.current.x, targetPos.current.z)
     if (dist < 5.2) {

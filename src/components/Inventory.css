@@ -1801,7 +1801,7 @@ input[type='range']::-moz-range-thumb {
   }
 
   .spotlight {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .spotlight-stage {
@@ -1933,6 +1933,254 @@ input[type='range']::-moz-range-thumb {
 
   .compare-slot span {
     display: none;
+  }
+}
+
+@media (max-width: 560px) {
+  .inventory-stats strong {
+    font-size: 1.6rem;
+  }
+
+  .spotlight {
+    margin-bottom: 2rem;
+    border-radius: 1.2rem;
+  }
+
+  .spotlight-stage {
+    aspect-ratio: 4 / 3;
+  }
+
+  .spotlight-angles button {
+    aspect-ratio: 4 / 3;
+  }
+
+  .spotlight-info {
+    padding: 1.15rem 1.1rem 1.2rem;
+  }
+
+  .spotlight-info .eyebrow {
+    margin-bottom: 0.8rem;
+  }
+
+  .spotlight-info h3 {
+    font-size: 1.9rem;
+    margin: 0.2rem 0 0.35rem;
+  }
+
+  .spotlight-version {
+    font-size: 0.82rem;
+  }
+
+  .spotlight-specs {
+    margin: 1rem 0;
+    gap: 0.4rem;
+  }
+
+  .spotlight-specs li {
+    padding: 0.5rem 0.6rem;
+    font-size: 0.78rem;
+  }
+
+  .spotlight-price {
+    margin-bottom: 0.9rem;
+  }
+
+  .spotlight-actions .btn {
+    flex: 1;
+    gap: 0.45rem;
+    padding-inline: 0.7rem;
+    white-space: nowrap;
+  }
+
+  .spotlight-picks {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    margin-inline: -1.1rem;
+    padding: 1rem 1.1rem 0;
+  }
+
+  .spotlight-picks::-webkit-scrollbar {
+    display: none;
+  }
+
+  .spotlight-picks button {
+    flex-shrink: 0;
+  }
+
+  .inventory-toolbar {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.45rem;
+    padding: 0.45rem;
+  }
+
+  .inv-search,
+  .inv-price {
+    grid-column: 1 / -1;
+  }
+
+  .inv-search,
+  .inv-select,
+  .inv-price {
+    min-height: 2.8rem;
+    padding-inline: 0.75rem;
+  }
+
+  .inv-select {
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: center;
+    gap: 0.1rem;
+    padding-block: 0.35rem;
+  }
+
+  .inv-select span {
+    font-size: 0.58rem;
+  }
+
+  .inv-search input,
+  .inv-select select {
+    font-size: 16px;
+  }
+
+  .inventory-segments {
+    margin-inline: -0.7rem;
+    padding-inline: 0.7rem;
+    margin-bottom: 1rem;
+  }
+
+  .inventory-summary {
+    margin-bottom: 0.9rem;
+    font-size: 0.84rem;
+  }
+
+  .vehicle-grid.is-grid,
+  .vehicle-grid.is-list {
+    gap: 0.7rem;
+  }
+
+  .vcard,
+  .vcard--list {
+    display: grid;
+    grid-template-columns: 40% minmax(0, 1fr);
+    border-radius: 1rem;
+  }
+
+  .vcard-media {
+    aspect-ratio: auto;
+    height: 100%;
+    min-height: 10.5rem;
+  }
+
+  .vcard-badges {
+    left: 0.45rem;
+    top: 0.45rem;
+  }
+
+  .vcard-badges span {
+    padding: 0.22rem 0.45rem;
+    font-size: 0.54rem;
+  }
+
+  .vcard-badges span + span,
+  .vcard-count,
+  .vcard-peek {
+    display: none;
+  }
+
+  .vcard-segments {
+    left: 0.5rem;
+    right: 0.5rem;
+    bottom: 0.45rem;
+    gap: 3px;
+  }
+
+  .vcard-body {
+    gap: 0.5rem;
+    padding: 0.75rem 0.8rem 0.8rem;
+  }
+
+  .vcard-head {
+    gap: 0.4rem;
+  }
+
+  .vcard-brand {
+    font-size: 0.58rem;
+    margin-bottom: 0.15rem;
+  }
+
+  .vcard h3 {
+    font-size: 1.05rem;
+  }
+
+  .vcard-version {
+    margin-top: 0.15rem;
+    font-size: 0.72rem;
+    -webkit-line-clamp: 1;
+    min-height: 0;
+  }
+
+  .vcard-compare {
+    padding: 0.38rem;
+  }
+
+  .vcard-compare span,
+  .vcard-extras {
+    display: none;
+  }
+
+  .vcard-specs {
+    gap: 0.25rem 0.5rem;
+    font-size: 0.7rem;
+  }
+
+  .vcard-specs svg {
+    width: 12px;
+    height: 12px;
+  }
+
+  .vcard-foot {
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45rem 0.6rem;
+    padding-top: 0.55rem;
+  }
+
+  .vcard-price strong {
+    font-size: 1.05rem;
+  }
+
+  .vcard-price span {
+    font-size: 0.62rem;
+  }
+
+  .vcard-wa,
+  .vcard-open {
+    height: 2.15rem;
+  }
+
+  .vcard-wa {
+    width: 2.15rem;
+  }
+
+  .vcard-open {
+    padding: 0 0.8rem;
+    font-size: 0.66rem;
+  }
+
+  .inventory-more .btn {
+    width: 100%;
+  }
+}
+
+@media (hover: none) {
+  .vcard:hover {
+    transform: none;
+    box-shadow: none;
+  }
+
+  .vcard:hover .vcard-media img {
+    transform: none;
   }
 }
 

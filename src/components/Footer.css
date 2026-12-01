@@ -69,7 +69,27 @@
 }
 
 @media (max-width: 720px) {
+  .site-footer {
+    padding: 2.8rem 0 5.5rem;
+  }
+
   .footer-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.8rem 1rem;
+    padding-bottom: 2rem;
+  }
+
+  .footer-brand-block {
+    grid-column: 1 / -1;
+  }
+
+  .footer-brand img {
+    height: 3.2rem;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 0.35rem;
+    font-size: 0.78rem;
   }
 }

@@ -213,4 +213,35 @@ ul {
   .container {
     width: min(1220px, calc(100% - 1.4rem));
   }
+
+  .section {
+    padding: 3.75rem 0;
+  }
+
+  .section-title {
+    font-size: clamp(2rem, 9.5vw, 2.6rem);
+  }
+
+  .section-lead {
+    margin-top: 0.85rem;
+    font-size: 0.96rem;
+    line-height: 1.6;
+  }
+
+  .eyebrow {
+    font-size: 0.66rem;
+    margin-bottom: 0.8rem;
+  }
+
+  .btn {
+    min-height: 3rem;
+    padding: 0 1.25rem;
+    font-size: 0.76rem;
+  }
+}
+
+@media (hover: none) {
+  .btn:hover {
+    transform: none;
+  }
 }

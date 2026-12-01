@@ -31,3 +31,17 @@
   width: fit-content;
   margin-top: 0.5rem;
 }
+
+@media (max-width: 720px) {
+  .promise {
+    padding: 3.5rem 0;
+  }
+
+  .promise-inner > p {
+    font-size: 0.96rem;
+  }
+
+  .promise .btn {
+    width: 100%;
+  }
+}
